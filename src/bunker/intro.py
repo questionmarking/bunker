@@ -10,13 +10,8 @@ from . import portrait
 from .themes import Theme
 
 
-<<<<<<< HEAD
 def play(console: Console, theme: Theme, duration: float = 2.6, hold: float = 0.6, mode: str = "quad") -> None:
     rows = portrait.load(console.width - 1, theme.scene, theme.path, mode)
-=======
-def play(console: Console, theme: Theme, duration: float = 2.6, hold: float = 0.6) -> None:
-    rows = portrait.load(console.width - 1, theme.scene, theme.path)
->>>>>>> 24c2df0c5fad34c362c36e551314eb859a11a72a
     pace = duration / len(rows)
     console.set_alt_screen(True)
     console.show_cursor(False)
