@@ -59,10 +59,6 @@ THEMES = (
         brand="M I S A K I", caption="class 3-3", label="SUBJECT",
         rows=(("name", "Mei Misaki"), ("from", "Another"), ("status", "online")),
     ),
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> 24c2df0c5fad34c362c36e551314eb859a11a72a
     Theme(
         "lain", "lain.jpg", (100, 0, 640, 540), (60, 0, 680, 720),
         fg="#9be8d3", accent="#5fb4ff", dim="#5f8aa8", dark="#1f3a5c", alert="#ff6f91",
@@ -75,11 +71,6 @@ THEMES = (
         brand="A 2", caption="YoRHa type A no.2", label="UNIT",
         rows=(("unit", "A2"), ("model", "YoRHa Type A No.2"), ("status", "online")),
     ),
-<<<<<<< HEAD
-=======
-=======
->>>>>>> 6d499c055cc54147031db2cf2cfd9aaaaa4e5186
->>>>>>> 24c2df0c5fad34c362c36e551314eb859a11a72a
 )
 
 KEYS = [theme.key for theme in THEMES]
