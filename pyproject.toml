@@ -4,7 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "bunker"
+<<<<<<< HEAD
 version = "0.2.0"
+=======
+version = "0.1.0"
+>>>>>>> 6d499c055cc54147031db2cf2cfd9aaaaa4e5186
 description = "A YoRHa-skinned system monitor for the terminal."
 readme = "README.md"
 requires-python = ">=3.9"

@@ -20,6 +20,7 @@ bunker
 | `3` nazuna | Nazuna Nanakusa | Call of the Night |
 | `4` himeno | Himeno | Chainsaw Man |
 | `5` mei | Mei Misaki | Another |
+<<<<<<< HEAD
 | `6` lain | Lain Iwakura | Serial Experiments Lain |
 | `7` a2 | A2 | NieR:Automata |
 
@@ -36,12 +37,20 @@ The last theme you used is remembered in `~/.bunker.json`. Start on a given one 
 | `space` | pause and resume |
 | `s` | save the current screen as an SVG in the working directory |
 | `q` | quit (Ctrl+C works too) |
+=======
+
+Press `t` for the next theme, `p` for the previous one, or a number to jump to one. The intro replays with the new artwork and palette. `q` or Ctrl+C quits. Start on a given theme with `bunker --theme makima`.
+>>>>>>> 6d499c055cc54147031db2cf2cfd9aaaaa4e5186
 
 ## Options
 
 | option | effect |
 | --- | --- |
+<<<<<<< HEAD
 | `--theme KEY` | starting theme (default: the last one used) |
+=======
+| `--theme KEY` | starting theme |
+>>>>>>> 6d499c055cc54147031db2cf2cfd9aaaaa4e5186
 | `--once` | print one frame and exit |
 | `--no-intro` | skip the scrolling artwork |
 | `--no-boot` | skip the startup lines |
