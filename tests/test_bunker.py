@@ -34,9 +34,21 @@ def test_frame_renders_for_every_theme(index):
     monitor = app.Monitor()
     monitor.sample()
     art = portrait.render(30, theme.face, theme.path)
+<<<<<<< HEAD
     console.print(app.frame(theme, monitor, art, 30, index, app.State()))
     text = console.export_text()
     assert "SYSTEM" in text and "PROCESSES" in text and theme.brand in text and "quit" in text
+=======
+<<<<<<< HEAD
+    console.print(app.frame(theme, monitor, art, 30, index, app.State()))
+    text = console.export_text()
+    assert "SYSTEM" in text and "PROCESSES" in text and theme.brand in text and "quit" in text
+=======
+    console.print(app.frame(theme, monitor, art, 30, index))
+    text = console.export_text()
+    assert "SYSTEM" in text and "PROCESSES" in text and theme.brand in text and "next" in text
+>>>>>>> 6d499c055cc54147031db2cf2cfd9aaaaa4e5186
+>>>>>>> 24c2df0c5fad34c362c36e551314eb859a11a72a
 
 
 @pytest.mark.parametrize("theme", THEMES, ids=lambda t: t.key)
@@ -48,6 +60,10 @@ def test_intro_runs_without_a_real_terminal(theme):
 
 def test_key_mapping():
     n = len(THEMES)
+<<<<<<< HEAD
+=======
+<<<<<<< HEAD
+>>>>>>> 24c2df0c5fad34c362c36e551314eb859a11a72a
     assert app.classify("q", 0) == ("quit",)
     assert app.classify("t", n - 1) == ("theme", 0)
     assert app.classify("p", 0) == ("theme", n - 1)
@@ -92,6 +108,7 @@ def test_pause_and_uptime_are_shown():
     text = console.export_text()
     assert "PAUSED" in text and "UP" in text
     assert app.duration(90061) == "1d 1h" and app.duration(3700) == "1h 01m" and app.duration(59) == "0m"
+<<<<<<< HEAD
 
 
 def test_glyph_table_matches_unicode_names():
@@ -123,3 +140,12 @@ def test_both_render_modes_have_the_same_layout(mode):
     theme = THEMES[0]
     rows = portrait.load(30, theme.face, theme.path, mode)
     assert len(rows) == 15 and all(len(row) == 30 for row in rows)
+=======
+=======
+    assert app.next_index("q", 0) == "quit"
+    assert app.next_index("t", n - 1) == 0
+    assert app.next_index("p", 0) == n - 1
+    assert app.next_index("3", 0) == 2
+    assert app.next_index("1", 0) is None and app.next_index("x", 0) is None
+>>>>>>> 6d499c055cc54147031db2cf2cfd9aaaaa4e5186
+>>>>>>> 24c2df0c5fad34c362c36e551314eb859a11a72a
